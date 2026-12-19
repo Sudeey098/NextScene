@@ -1,0 +1,373 @@
+movieId,title,genres
+200001,Avengers: Endgame (2019),Action|Adventure|Sci-Fi
+200002,Joker (2019),Crime|Drama|Thriller
+200003,Parasite (2019),Comedy|Drama|Thriller
+200004,1917 (2019),Drama|War
+200005,Once Upon a Time in Hollywood (2019),Comedy|Drama
+200006,"Irishman, The (2019)",Crime|Drama
+200007,Knives Out (2019),Comedy|Crime|Mystery
+200008,Marriage Story (2019),Drama|Romance
+200009,Little Women (2019),Drama|Romance
+200010,Ford v Ferrari (2019),Action|Drama
+200011,Toy Story 4 (2019),Adventure|Animation|Children|Comedy|Fantasy
+200012,Frozen II (2019),Adventure|Animation|Children|Comedy|Fantasy|Musical
+200013,"Lion King, The (2019)",Adventure|Animation|Children|Drama|Musical
+200014,Captain Marvel (2019),Action|Adventure|Sci-Fi
+200015,Spider-Man: Far From Home (2019),Action|Adventure|Sci-Fi
+200016,Star Wars: The Rise of Skywalker (2019),Action|Adventure|Sci-Fi
+200017,Us (2019),Horror|Thriller
+200018,Midsommar (2019),Drama|Horror|Mystery
+200019,It Chapter Two (2019),Fantasy|Horror
+200020,Doctor Sleep (2019),Horror|Thriller
+200021,John Wick: Chapter 3 - Parabellum (2019),Action|Crime|Thriller
+200022,Aladdin (2019),Adventure|Children|Comedy|Fantasy|Musical|Romance
+200023,Jojo Rabbit (2019),Comedy|Drama|War
+200024,"Farewell, The (2019)",Comedy|Drama
+200025,Uncut Gems (2019),Crime|Drama|Thriller
+200026,Rocketman (2019),Drama|Musical
+200027,Booksmart (2019),Comedy
+200028,Hustlers (2019),Comedy|Crime|Drama
+200029,Zombieland: Double Tap (2019),Comedy|Horror
+200030,Godzilla: King of the Monsters (2019),Action|Adventure|Sci-Fi
+200031,How to Train Your Dragon: The Hidden World (2019),Adventure|Animation|Children|Fantasy
+200032,Klaus (2019),Adventure|Animation|Children|Comedy
+200033,Ad Astra (2019),Adventure|Drama|Sci-Fi
+200034,Bombshell (2019),Drama
+200035,Pain and Glory (2019),Drama
+200036,Portrait of a Lady on Fire (2019),Drama|Romance
+200037,"Lighthouse, The (2019)",Drama|Fantasy|Horror
+200038,Jumanji: The Next Level (2019),Adventure|Comedy|Fantasy
+200039,Glass (2019),Drama|Sci-Fi|Thriller
+200040,Tenet (2020),Action|Sci-Fi|Thriller
+200041,Soul (2020),Adventure|Animation|Children|Comedy|Fantasy|Musical
+200042,Onward (2020),Adventure|Animation|Children|Comedy|Fantasy
+200043,Bad Boys for Life (2020),Action|Comedy|Crime|Thriller
+200044,Sonic the Hedgehog (2020),Action|Adventure|Children|Comedy|Sci-Fi
+200045,Birds of Prey (2020),Action|Comedy|Crime
+200046,"Invisible Man, The (2020)",Horror|Sci-Fi|Thriller
+200047,Wonder Woman 1984 (2020),Action|Adventure|Fantasy
+200048,Nomadland (2020),Drama
+200049,Promising Young Woman (2020),Crime|Drama|Thriller
+200050,"Trial of the Chicago 7, The (2020)",Drama
+200051,Minari (2020),Drama
+200052,Mank (2020),Drama
+200053,Palm Springs (2020),Comedy|Fantasy|Romance|Sci-Fi
+200054,Da 5 Bloods (2020),Adventure|Drama|War
+200055,"Half of It, The (2020)",Comedy|Drama|Romance
+200056,Emma (2020),Comedy|Drama|Romance
+200057,Sound of Metal (2020),Drama
+200058,Ma Rainey's Black Bottom (2020),Drama|Musical
+200059,One Night in Miami... (2020),Drama
+200060,"Father, The (2020)",Drama
+200061,Borat Subsequent Moviefilm (2020),Comedy
+200062,Enola Holmes (2020),Adventure|Crime|Drama|Mystery
+200063,"Old Guard, The (2020)",Action|Fantasy
+200064,Mulan (2020),Action|Adventure|Drama|War
+200065,Extraction (2020),Action|Thriller
+200066,Project Power (2020),Action|Crime|Sci-Fi
+200067,"Gentlemen, The (2020)",Action|Comedy|Crime
+200068,Hamilton (2020),Drama|Musical
+200069,Over the Moon (2020),Adventure|Animation|Children|Fantasy|Musical
+200070,Wolfwalkers (2020),Adventure|Animation|Children|Fantasy
+200071,Greyhound (2020),Action|Drama|War
+200072,"Devil All the Time, The (2020)",Crime|Drama|Thriller
+200073,Dolittle (2020),Adventure|Children|Comedy|Fantasy
+200074,Bloodshot (2020),Action|Sci-Fi
+200075,Underwater (2020),Action|Horror|Sci-Fi|Thriller
+200076,"Midnight Sky, The (2020)",Drama|Sci-Fi
+200077,Another Round (2020),Comedy|Drama
+200078,Dune (2021),Action|Adventure|Drama|Sci-Fi
+200079,Spider-Man: No Way Home (2021),Action|Adventure|Sci-Fi
+200080,Shang-Chi and the Legend of the Ten Rings (2021),Action|Adventure|Fantasy|Sci-Fi
+200081,Eternals (2021),Action|Adventure|Fantasy|Sci-Fi
+200082,Black Widow (2021),Action|Adventure|Sci-Fi|Thriller
+200083,No Time to Die (2021),Action|Adventure|Thriller
+200084,"Suicide Squad, The (2021)",Action|Adventure|Comedy|Sci-Fi
+200085,Godzilla vs. Kong (2021),Action|Sci-Fi
+200086,Free Guy (2021),Action|Adventure|Comedy|Sci-Fi
+200087,Jungle Cruise (2021),Action|Adventure|Children|Comedy|Fantasy
+200088,"Quiet Place Part II, A (2021)",Horror|Sci-Fi|Thriller
+200089,Luca (2021),Adventure|Animation|Children|Comedy|Fantasy
+200090,Encanto (2021),Animation|Children|Comedy|Fantasy|Musical
+200091,Raya and the Last Dragon (2021),Action|Adventure|Animation|Children|Fantasy
+200092,"Power of the Dog, The (2021)",Drama|Western
+200093,Belfast (2021),Drama
+200094,West Side Story (2021),Crime|Drama|Musical|Romance
+200095,CODA (2021),Comedy|Drama|Musical|Romance
+200096,King Richard (2021),Drama
+200097,Licorice Pizza (2021),Comedy|Drama|Romance
+200098,Drive My Car (2021),Drama
+200099,"French Dispatch, The (2021)",Comedy|Drama|Romance
+200100,"Tick, Tick... Boom! (2021)",Drama|Musical
+200101,House of Gucci (2021),Crime|Drama
+200102,Last Night in Soho (2021),Horror|Mystery|Thriller
+200103,Don't Look Up (2021),Comedy|Drama|Sci-Fi
+200104,"Matrix Resurrections, The (2021)",Action|Sci-Fi
+200105,Ghostbusters: Afterlife (2021),Adventure|Comedy|Fantasy|Sci-Fi
+200106,Cruella (2021),Comedy|Crime
+200107,Venom: Let There Be Carnage (2021),Action|Sci-Fi|Thriller
+200108,F9: The Fast Saga (2021),Action|Crime|Thriller
+200109,Space Jam: A New Legacy (2021),Adventure|Animation|Children|Comedy|Fantasy|Sci-Fi
+200110,Candyman (2021),Horror|Thriller
+200111,"Mitchells vs. the Machines, The (2021)",Adventure|Animation|Children|Comedy|Sci-Fi
+200112,Judas and the Black Messiah (2021),Drama
+200113,Spencer (2021),Drama
+200114,Pig (2021),Drama|Thriller
+200115,Summer of Soul (2021),Documentary|Musical
+200116,Top Gun: Maverick (2022),Action|Drama
+200117,Avatar: The Way of Water (2022),Action|Adventure|Fantasy|Sci-Fi
+200118,Everything Everywhere All at Once (2022),Action|Adventure|Comedy|Sci-Fi
+200119,"Batman, The (2022)",Action|Crime|Mystery|Thriller
+200120,Doctor Strange in the Multiverse of Madness (2022),Action|Adventure|Fantasy|Sci-Fi
+200121,Black Panther: Wakanda Forever (2022),Action|Adventure|Drama|Sci-Fi
+200122,Thor: Love and Thunder (2022),Action|Adventure|Comedy|Fantasy
+200123,Jurassic World Dominion (2022),Action|Adventure|Sci-Fi
+200124,Minions: The Rise of Gru (2022),Adventure|Animation|Children|Comedy
+200125,"Banshees of Inisherin, The (2022)",Comedy|Drama
+200126,"Fabelmans, The (2022)",Drama
+200127,Tár (2022),Drama
+200128,Elvis (2022),Drama|Musical
+200129,Nope (2022),Horror|Mystery|Sci-Fi
+200130,Barbarian (2022),Horror|Thriller
+200131,Smile (2022),Horror|Mystery|Thriller
+200132,Glass Onion: A Knives Out Mystery (2022),Comedy|Crime|Mystery
+200133,RRR (2022),Action|Drama
+200134,Triangle of Sadness (2022),Comedy|Drama
+200135,All Quiet on the Western Front (2022),Action|Drama|War
+200136,"Whale, The (2022)",Drama
+200137,Women Talking (2022),Drama
+200138,Aftersun (2022),Drama
+200139,Guillermo del Toro's Pinocchio (2022),Animation|Children|Fantasy|Musical
+200140,Puss in Boots: The Last Wish (2022),Adventure|Animation|Children|Comedy|Fantasy
+200141,Turning Red (2022),Animation|Children|Comedy|Fantasy
+200142,Lightyear (2022),Adventure|Animation|Children|Sci-Fi
+200143,Sonic the Hedgehog 2 (2022),Action|Adventure|Children|Comedy|Sci-Fi
+200144,Bullet Train (2022),Action|Comedy|Thriller
+200145,"Northman, The (2022)",Action|Adventure|Drama
+200146,Black Adam (2022),Action|Fantasy|Sci-Fi
+200147,"Menu, The (2022)",Comedy|Horror|Thriller
+200148,Marcel the Shell with Shoes On (2022),Animation|Children|Comedy|Drama
+200149,Decision to Leave (2022),Crime|Drama|Mystery|Romance|Thriller
+200150,Prey (2022),Action|Adventure|Horror|Sci-Fi|Thriller
+200151,Don't Worry Darling (2022),Drama|Mystery|Sci-Fi|Thriller
+200152,"Woman King, The (2022)",Action|Drama
+200153,Scream (2022),Horror|Mystery|Thriller
+200154,Oppenheimer (2023),Drama
+200155,Barbie (2023),Adventure|Comedy|Fantasy
+200156,"Super Mario Bros. Movie, The (2023)",Adventure|Animation|Children|Comedy|Fantasy
+200157,Spider-Man: Across the Spider-Verse (2023),Action|Adventure|Animation|Sci-Fi
+200158,Guardians of the Galaxy Vol. 3 (2023),Action|Adventure|Comedy|Sci-Fi
+200159,John Wick: Chapter 4 (2023),Action|Crime|Thriller
+200160,Mission: Impossible - Dead Reckoning Part One (2023),Action|Adventure|Thriller
+200161,Poor Things (2023),Comedy|Drama|Romance|Sci-Fi
+200162,Killers of the Flower Moon (2023),Crime|Drama|Western
+200163,Past Lives (2023),Drama|Romance
+200164,"Holdovers, The (2023)",Comedy|Drama
+200165,Anatomy of a Fall (2023),Crime|Drama|Mystery|Thriller
+200166,"Zone of Interest, The (2023)",Drama|War
+200167,American Fiction (2023),Comedy|Drama
+200168,Maestro (2023),Drama|Romance
+200169,Wonka (2023),Adventure|Children|Comedy|Fantasy|Musical
+200170,Napoleon (2023),Action|Adventure|Drama|War
+200171,Godzilla Minus One (2023),Action|Drama|Horror|Sci-Fi
+200172,"Boy and the Heron, The (2023)",Adventure|Animation|Children|Fantasy
+200173,Elemental (2023),Animation|Children|Comedy|Fantasy|Romance
+200174,Wish (2023),Animation|Children|Comedy|Fantasy|Musical
+200175,"Little Mermaid, The (2023)",Adventure|Children|Fantasy|Musical|Romance
+200176,Indiana Jones and the Dial of Destiny (2023),Action|Adventure
+200177,"Flash, The (2023)",Action|Adventure|Sci-Fi
+200178,Fast X (2023),Action|Crime|Thriller
+200179,Evil Dead Rise (2023),Horror
+200180,Saltburn (2023),Comedy|Drama|Thriller
+200181,Anyone but You (2023),Comedy|Romance
+200182,Talk to Me (2023),Horror
+200183,Five Nights at Freddy's (2023),Horror|Mystery
+200184,"Equalizer 3, The (2023)",Action|Crime|Thriller
+200185,Air (2023),Drama
+200186,Creed III (2023),Drama
+200187,"Marvels, The (2023)",Action|Adventure|Sci-Fi
+200188,"Hunger Games: The Ballad of Songbirds & Snakes, The (2023)",Action|Adventure|Drama|Sci-Fi
+200189,Asteroid City (2023),Comedy|Drama|Romance|Sci-Fi
+200190,Priscilla (2023),Drama|Romance
+200191,"Color Purple, The (2023)",Drama|Musical
+200192,Dune: Part Two (2024),Action|Adventure|Drama|Sci-Fi
+200193,Inside Out 2 (2024),Adventure|Animation|Children|Comedy
+200194,Deadpool & Wolverine (2024),Action|Adventure|Comedy|Sci-Fi
+200195,Wicked (2024),Drama|Fantasy|Musical|Romance
+200196,Moana 2 (2024),Adventure|Animation|Children|Comedy|Musical
+200197,Despicable Me 4 (2024),Action|Adventure|Animation|Children|Comedy
+200198,Mufasa: The Lion King (2024),Adventure|Animation|Children|Drama|Musical
+200199,Godzilla x Kong: The New Empire (2024),Action|Adventure|Sci-Fi
+200200,Kung Fu Panda 4 (2024),Action|Adventure|Animation|Children|Comedy
+200201,Twisters (2024),Action|Adventure|Thriller
+200202,Gladiator II (2024),Action|Adventure|Drama
+200203,Beetlejuice Beetlejuice (2024),Comedy|Fantasy|Horror
+200204,Venom: The Last Dance (2024),Action|Adventure|Sci-Fi
+200205,Kingdom of the Planet of the Apes (2024),Action|Adventure|Sci-Fi
+200206,Furiosa: A Mad Max Saga (2024),Action|Adventure|Sci-Fi
+200207,Bad Boys: Ride or Die (2024),Action|Comedy|Crime|Thriller
+200208,"Quiet Place: Day One, A (2024)",Horror|Sci-Fi|Thriller
+200209,Alien: Romulus (2024),Horror|Sci-Fi|Thriller
+200210,Civil War (2024),Action|Drama|Thriller|War
+200211,Anora (2024),Comedy|Drama|Romance
+200212,"Brutalist, The (2024)",Drama
+200213,Conclave (2024),Drama|Mystery|Thriller
+200214,"Complete Unknown, A (2024)",Drama|Musical
+200215,Emilia Pérez (2024),Crime|Drama|Musical
+200216,"Substance, The (2024)",Drama|Horror|Sci-Fi
+200217,Challengers (2024),Drama|Romance
+200218,"Real Pain, A (2024)",Comedy|Drama
+200219,Nosferatu (2024),Fantasy|Horror
+200220,"Wild Robot, The (2024)",Adventure|Animation|Children|Sci-Fi
+200221,Sing Sing (2024),Drama
+200222,Flow (2024),Adventure|Animation|Children|Fantasy
+200223,Longlegs (2024),Crime|Horror|Mystery|Thriller
+200224,Speak No Evil (2024),Horror|Thriller
+200225,Joker: Folie à Deux (2024),Crime|Drama|Musical|Thriller
+200226,Megalopolis (2024),Drama|Sci-Fi
+200227,Saturday Night (2024),Comedy|Drama
+200228,Heretic (2024),Horror|Thriller
+200229,I Saw the TV Glow (2024),Drama|Horror|Mystery
+200230,Hit Man (2024),Comedy|Crime|Romance
+200231,Ghostbusters: Frozen Empire (2024),Adventure|Comedy|Fantasy
+200232,Terrifier 3 (2024),Horror
+200233,Sinners (2025),Drama|Horror|Thriller
+200234,"Minecraft Movie, A (2025)",Adventure|Children|Comedy|Fantasy
+200235,Mission: Impossible - The Final Reckoning (2025),Action|Adventure|Thriller
+200236,Superman (2025),Action|Adventure|Sci-Fi
+200237,Thunderbolts* (2025),Action|Adventure|Sci-Fi
+200238,Captain America: Brave New World (2025),Action|Adventure|Sci-Fi|Thriller
+200239,"Fantastic Four: First Steps, The (2025)",Action|Adventure|Sci-Fi
+200240,Jurassic World Rebirth (2025),Action|Adventure|Sci-Fi
+200241,F1 (2025),Action|Drama
+200242,Lilo & Stitch (2025),Adventure|Children|Comedy|Sci-Fi
+200243,How to Train Your Dragon (2025),Action|Adventure|Children|Fantasy
+200244,Zootopia 2 (2025),Adventure|Animation|Children|Comedy|Mystery
+200245,Ne Zha 2 (2025),Action|Adventure|Animation|Fantasy
+200246,Demon Slayer: Kimetsu no Yaiba - The Movie: Infinity Castle (2025),Action|Animation|Fantasy
+200247,KPop Demon Hunters (2025),Action|Animation|Comedy|Fantasy|Musical
+200248,Wicked: For Good (2025),Drama|Fantasy|Musical|Romance
+200249,Avatar: Fire and Ash (2025),Action|Adventure|Fantasy|Sci-Fi
+200250,Weapons (2025),Horror|Mystery|Thriller
+200251,One Battle After Another (2025),Action|Crime|Drama|Thriller
+200252,Frankenstein (2025),Drama|Fantasy|Horror|Sci-Fi
+200253,Hamnet (2025),Drama
+200254,Marty Supreme (2025),Comedy|Drama
+200255,Sentimental Value (2025),Drama
+200256,Train Dreams (2025),Drama|Western
+200257,Bugonia (2025),Comedy|Sci-Fi|Thriller
+200258,Nuremberg (2025),Drama|War
+200259,Wake Up Dead Man: A Knives Out Mystery (2025),Comedy|Crime|Mystery
+200260,Eddington (2025),Drama|Thriller|Western
+200261,Companion (2025),Horror|Sci-Fi|Thriller
+200262,"Monkey, The (2025)",Comedy|Horror
+200263,Novocaine (2025),Action|Comedy|Crime|Thriller
+200264,Mickey 17 (2025),Adventure|Comedy|Sci-Fi
+200265,Final Destination Bloodlines (2025),Horror|Mystery|Thriller
+200266,28 Years Later (2025),Horror|Sci-Fi|Thriller
+200267,"Conjuring: Last Rites, The (2025)",Horror|Mystery|Thriller
+200268,Bring Her Back (2025),Horror
+200269,Predator: Badlands (2025),Action|Adventure|Sci-Fi
+200270,"Running Man, The (2025)",Action|Sci-Fi|Thriller
+200271,Tron: Ares (2025),Action|Adventure|Sci-Fi
+200272,Black Phone 2 (2025),Horror|Thriller
+200273,"Naked Gun, The (2025)",Action|Comedy|Crime
+200274,Materialists (2025),Comedy|Drama|Romance
+200275,Ballerina (2025),Action|Crime|Thriller
+200276,Elio (2025),Adventure|Animation|Children|Comedy|Sci-Fi
+200277,"Housemaid, The (2025)",Mystery|Thriller
+200278,Anaconda (2025),Action|Adventure|Comedy
+200279,"SpongeBob Movie: Search for SquarePants, The (2025)",Adventure|Animation|Children|Comedy
+200280,Song Sung Blue (2025),Drama|Musical|Romance
+200281,Spider-Man: Brand New Day (2026),Action|Adventure|Sci-Fi
+200282,"Odyssey, The (2026)",Action|Adventure|Drama|Fantasy
+200283,Toy Story 5 (2026),Adventure|Animation|Children|Comedy
+200284,"Super Mario Galaxy Movie, The (2026)",Adventure|Animation|Children|Comedy|Fantasy
+200285,Michael (2026),Drama|Musical
+200286,Project Hail Mary (2026),Adventure|Drama|Sci-Fi
+200287,"Hunger Games: Sunrise on the Reaping, The (2026)",Action|Adventure|Drama|Sci-Fi
+200288,Obsession (2026),Horror
+200289,"Devil Wears Prada 2, The (2026)",Comedy|Drama
+200290,Backrooms (2026),Horror|Sci-Fi
+200291,Minions & Monsters (2026),Adventure|Animation|Children|Comedy
+200292,Avengers: Doomsday (2026),Action|Adventure|Sci-Fi
+200293,Star Wars: The Mandalorian and Grogu (2026),Action|Adventure|Sci-Fi
+200294,Hoppers (2026),Adventure|Animation|Children|Comedy|Sci-Fi
+200295,Resident Evil (2026),Horror
+200296,Moana (2026),Adventure|Children|Fantasy|Musical
+200297,Scream 7 (2026),Horror|Mystery|Thriller
+200298,Disclosure Day (2026),Sci-Fi|Thriller
+200299,Scary Movie (2026),Comedy
+200300,GOAT (2026),Animation|Children|Comedy
+200301,Wuthering Heights (2026),Drama|Romance
+200302,Mortal Kombat II (2026),Action|Adventure|Fantasy
+200303,Verity (2026),Mystery|Thriller
+200304,Supergirl (2026),Action|Adventure|Sci-Fi
+200305,Practical Magic 2 (2026),Comedy|Fantasy|Romance
+200306,Heart of the Beast (2026),Thriller
+200307,Clayface (2026),Horror|Sci-Fi
+200308,Focker In-Law (2026),Comedy
+200309,Insidious: Out of the Further (2026),Horror|Thriller
+200310,"Sheep Detectives, The (2026)",Comedy|Mystery
+200311,Masters of the Universe (2026),Action|Adventure|Fantasy|Sci-Fi
+200312,Send Help (2026),Comedy|Horror|Thriller
+200313,Ebenezer (2026),Comedy
+200314,Coyote vs. Acme (2026),Adventure|Animation|Children|Comedy
+200315,Godzilla Minus Zero (2026),Action|Drama|Sci-Fi
+200316,"Cat in the Hat, The (2026)",Adventure|Animation|Children|Comedy|Fantasy
+200317,Other Mommy (2026),Horror
+200318,Street Fighter (2026),Action
+200319,Wildwood (2026),Adventure|Animation|Children|Fantasy
+200320,"End of Oak Street, The (2026)",Thriller
+200321,PAW Patrol: The Dino Movie (2026),Adventure|Animation|Children|Comedy
+200322,Disney's Hexed (2026),Adventure|Animation|Children|Comedy|Fantasy
+200323,Reminders of Him (2026),Drama|Romance
+200324,"Drama, The (2026)",Drama|Romance
+200325,Primetime (2026),Drama
+200326,Young Washington (2026),Drama
+200327,Iron Lung (2026),Horror|Sci-Fi
+200328,Dune: Part Three (2026),Action|Adventure|Drama|Sci-Fi
+200329,Forgotten Island (2026),Adventure
+200330,Crime 101 (2026),Crime|Thriller
+200331,I Play Rocky (2026),Drama
+200332,Ramayana Part 1 (2026),Action|Adventure|Drama|Fantasy
+200333,Evil Dead Burn (2026),Horror
+200334,Lee Cronin's The Mummy (2026),Horror
+200335,Dhurandhar: The Revenge (2026),Action|Thriller
+200336,Buddy (2026),Horror
+200337,"Invite, The (2026)",Comedy
+200338,Solo Mio (2026),Comedy|Romance
+200339,Primate (2026),Horror|Thriller
+200340,28 Years Later: The Bone Temple (2026),Horror|Sci-Fi|Thriller
+200341,Wicker (2026),Comedy
+200342,Mercy (2026),Sci-Fi|Thriller
+200343,Wild Horse Nine (2026),Comedy
+200344,Ready or Not 2: Here I Come (2026),Comedy|Horror|Thriller
+200345,Drummer Boy (2026),Drama|Musical
+200346,Hadestown: The Musical (2026),Musical
+200347,"Breadwinner, The (2026)",Comedy
+200348,undertone (2026),Horror
+200349,Sense and Sensibility (2026),Drama|Romance
+200350,"You, Me & Tuscany (2026)",Comedy|Romance
+200351,I Can Only Imagine 2 (2026),Drama
+200352,Digger (2026),Comedy
+200353,Passenger (2026),Horror
+200354,Greenland 2: Migration (2026),Action|Sci-Fi|Thriller
+200355,Whalefall (2026),Adventure|Thriller
+200356,Hokum (2026),Horror
+200357,Mutiny (2026),Action
+200358,By Any Means (2026),Thriller
+200359,Pressure (2026),Drama|War
+200360,Tony (2026),Drama
+200361,Violent Night 2 (2026),Action|Comedy
+200362,Ghost Soldier (2026),Action
+200363,"Dog Stars, The (2026)",Adventure|Drama|Sci-Fi
+200364,Runner (2026),Action
+200365,EPiC: Elvis Presley in Concert (2026),Documentary|Musical
+200366,Border 2 (2026),Action|Drama|War
+200367,HUMINT (2026),Action|Thriller
+200368,Pegasus 3 (2026),Action|Comedy|Drama
+200369,Dear You (2026),Drama
+200370,Night King (2026),Comedy
+200371,Bhooth Bangla (2026),Comedy|Horror
+200372,"Exit 8, The (2026)",Horror|Mystery
