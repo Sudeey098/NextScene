@@ -376,8 +376,7 @@ def test_app_streamlit_runs(tmp_path, monkeypatch):
     assert not at.error
     assert not at.exception
 
-    rec_btn = next(b for b in at.button if b.label == "Benzer Filmleri Bul")
-    rec_btn.click().run()
+    at.selectbox(key="rec_google_search_fallback").select(79132).run()
     assert not at.error
     assert not at.exception
     assert any("Öneriler Hazır!" in s.value for s in at.success)
