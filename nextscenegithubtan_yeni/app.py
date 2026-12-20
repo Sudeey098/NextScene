@@ -15,6 +15,7 @@ from friends_ui import render_friends_page
 from movie_ratings import load_dataset_ratings_stats, normalize_display_title
 from rating_ui import render_auth_screen, render_movie_rating_panel
 from recommender import get_recommendations
+from smart_recommender import smart_rank
 from search_ui import build_search_index, render_google_movie_search, stil_uygula
 
 
